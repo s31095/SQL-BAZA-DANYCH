@@ -1,0 +1,42 @@
+
+System służy do zarządzania kampaniami reklamowymi prowadzonymi dla różnych klientów z różnych branż. Każda kampania posiada przypisanych pracowników, budżet, zestaw materiałów reklamowych oraz informacje o nośnikach (Medium), przez które jest emitowana. System umożliwia śledzenie relacji między klientami, kampaniami, pracownikami i mediami.
+Dla klienta przechowywane są takie dane jak: imię, nazwisko, numer telefonu, data dołączenia do bazy oraz informacja, z jakiej branży pochodzi. Branża jest wskazywana jako osobna wartość z przypisaną nazwą (np. IT, Finanse, Marketing).
+Jeden klient może mieć wiele kampanii reklamowych. Klient należy dokładnie do jednej branży.
+Każda kampania ma swoją nazwę, datę rozpoczęcia i zakończenia oraz wskazuje, którego klienta dotyczy. Kampania może zawierać wiele materiałów reklamowych oraz mieć przypisany dokładnie jeden budżet (z określoną walutą).
+Z kampanią związani są także pracownicy — jedna kampania może mieć wielu przypisanych pracowników, a jeden pracownik może brać udział w wielu kampaniach (relacja wiele-do-wielu).
+W systemie zapisani są pracownicy realizujący kampanie. Każdy pracownik ma dane osobowe, adres e-mail, datę zatrudnienia oraz przypisane stanowisko (np. specjalista, grafik, dyrektor)
+Każda kampania ma przypisany budżet (dokładnie jeden), który zawiera kwotę i informację o walucie.
+Każda kampania może posiadać wiele materiałów reklamowych. Każdy materiał ma nazwę pliku oraz krótki opis. Dodatkowo przypisane jest medium, przez które dany materiał jest emitowany (np. Facebook, TV, radio). Każdy materiał jest więc związany z jedną kampanią oraz jednym medium.
+Nośniki reklamowe (media) są zapisywane jako osobna tabela. Każdy nośnik (np. Instagram, Billboard) jest przypisany do jednego typu medium, który określa ogólną kategorię (np. Online, Outdoor, TV, Social Media).
+System umożliwia również rejestrowanie sprzętu wykorzystywanego przez pracowników. Każdy sprzęt ma przypisany typ sprzętu (np. laptop, tablet, kamera) oraz  pracownika, który go użytkuje. Typ sprzętu jest przechowywany jako osobna encja i może być przypisany do wielu egzemplarzy sprzętu, natomiast każdy sprzęt ma dokładnie jeden typ.
+Dodatkowo system pozwala na ewidencję umów zawieranych z klientami. Każda umowa zawiera nazwe, datę podpisania, datę ważności oraz krótki opis. Umowa jest powiązana z jednym klientem, natomiast jeden klient może mieć wiele umów (relacja jeden-do-wielu).
+•	Klient może mieć wiele kampanii.
+•	Kampania ma dokładnie jednego klienta.
+•	Kampania ma wielu pracowników (relacja wiele-do-wielu).
+•	Kampania ma dokładnie jeden budżet i budżet należy do jednej kampanii.
+•	Budżet używa jednej waluty, a waluta może być przypisana wielu budżetom.
+•	Kampania ma wiele materiałów reklamowych, każdy materiał należy do jednej kampanii.
+•	Każdy materiał jest emitowany przez jedno medium.
+•	Każde medium ma przypisany jeden typ (np. TV, Online).
+•	Pracownik może występować w wielu kampaniach
+•	Każdy pracownik ma przypisane jedno stanowisko.
+•	Klient należy do jednej branży.
+•	Jeden pracownik może mieć przypisanych wiele egzemplarzy sprzętu, każdy egzemplarz sprzętu może być przypisany tylko jednemu pracownikowi.
+
+
+5 przykladowych funkcjonalności bazy (pytań na które może odpowiedzieć)
+1.	Wyświetlenie listy materiałów reklamowych, które są przypisane do kampanii i wyświetlane prez medium należące do typu (Przykład 1 zapytanie SQL)
+•	Cel - Zarządzanie materiałami reklamowymi i miejscem ich publikacji
+2.	Wyświetlenie pracowników i kampanie przy których pracowali (Przykład 2 zapytanie SQL)
+•	Cel - Zarządzanie zespołem realizującym kampanie 
+3.	Łączny budżet w danej kampanii (Przykład 3 zapytanie SQL)
+•	Cel – Monitorowanie finansów konkretnej kampanii 
+4.	Sprzęt przypisany do pracownika
+•	Cel – Zarządzanie sprzętem slużbowym
+5.	Sprawdzenie, którzy pracownicy brali udział w realizacji konkretnej kampanii reklamowej 
+•	Cel – Identyfikacja zespołu odpowiedzialnego za daną kampanię
+
+
+
+
+
